@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FEGLE - Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>FEGLE</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html" class="active">Search</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Search YouTube</h2>
+      <input type="text" id="searchBox" placeholder="What do you want to watch?">
+      <button onclick="searchYouTube()">Search</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 FEGLE</p>
+  </footer>
+
+  <script>
+    function searchYouTube() {
+      let query = document.getElementById("searchBox").value;
+      if(query.trim() !== "") {
+        window.open(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, "_blank");
+      }
+    }
+  </script>
+</body>
+</html>
